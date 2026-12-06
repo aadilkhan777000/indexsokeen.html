@@ -1,0 +1,132 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #0a0606;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+    font-family: Arial, sans-serif;
+}
+
+.container {
+    text-align: center;
+}
+
+h1 {
+    color: #9a5b7f;
+    margin-bottom: 30px;
+    text-shadow: 0 0 15px #7a2e57;
+}
+
+#ui {
+    position: relative;
+    width: 350px;
+    height: 350px;
+}
+
+.love {
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    transform:
+        translate(-50%, -50%) rotate(var(--angle)) translateY(var(--distance));
+    animation: glow 2s infinite alternate;
+}
+
+.love_word {
+    color: #ffb6d9;
+    font-size: 9px;
+    font-weight: bold;
+    white-space: nowrap;
+    text-shadow: 0 0 8px #ff1493;
+}
+
+@keyframes glow {
+    from {
+        opacity: 0.4;
+    }
+
+    to {
+        opacity: 1;
+    }
+}
+
+@media (max-width: 400px) {
+    #ui {
+        transform: scale(0.85);
+    }
+}
+
+
+/* Heart ki position fixed rahegi */
+#ui {
+    position: relative;
+    width: 350px;
+    height: 350px;
+}
+
+/* Sirf I Love You text rotate hoga */
+.love_word {
+    display: inline-block;
+    color: #ff69b4;
+    font-size: 10px;
+    font-weight: bold;
+    white-space: nowrap;
+    text-shadow: 0 0 10px #ff1493;
+
+    animation: textRotate 2s linear infinite;
+}
+
+@keyframes textRotate {
+    from {
+        transform: rotate(0deg);
+    }
+
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+#ui {
+    position: relative;
+    width: 350px;
+    height: 350px;
+    animation: vibrate 0.12s infinite,
+        heartbeat 1.2s ease-in-out infinite;
+}
+
+
+/* Heart ki position fixed rahegi */
+#ui {
+    position: relative;
+    width: 350px;
+    height: 350px;
+}
+
+/* Sirf I Love You text rotate hoga */
+.love_word {
+    display: inline-block;
+    color: #ff69b4;
+    font-size: 10px;
+    font-weight: bold;
+    white-space: nowrap;
+    text-shadow: 0 0 10px #ff1493;
+
+    animation: textRotate 2s linear infinite;
+}
+
+@keyframes textRotate {
+    from {
+        transform: rotate(0deg);
+    }
+
+    to {
+        transform: rotate(360deg);
+    }
+}
